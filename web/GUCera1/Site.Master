@@ -1,0 +1,48 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="GUCera1.SiteMaster" %>
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Postgraduate Office</title>
+    <link href="Content/site.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body id="PageBody" runat="server">
+    <form id="MainForm" runat="server">
+        <header class="topbar">
+            <a class="brand" href="Default.aspx">
+                <span class="brand-mark" aria-hidden="true">PG</span>
+                <span class="brand-name">Postgraduate Office</span>
+            </a>
+            <asp:PlaceHolder ID="UserArea" runat="server" Visible="false">
+                <div class="user">
+                    <span class="user-name"><asp:Literal ID="UserNameText" runat="server" Mode="Encode" /></span>
+                    <span class="user-role"><asp:Literal ID="UserRoleText" runat="server" Mode="Encode" /></span>
+                    <asp:Button ID="SignOutButton" runat="server" Text="Sign out" CssClass="btn btn-quiet"
+                        OnClick="SignOut_Click" CausesValidation="false" UseSubmitBehavior="false" />
+                </div>
+            </asp:PlaceHolder>
+        </header>
+        <div class="shell">
+            <asp:PlaceHolder ID="NavArea" runat="server" Visible="false">
+                <nav class="sidenav" aria-label="Main">
+                    <asp:Literal ID="NavLinks" runat="server" />
+                </nav>
+            </asp:PlaceHolder>
+            <main class="content">
+                <div class="page-head">
+                    <h1><asp:Literal ID="PageHeading" runat="server" Mode="Encode" /></h1>
+                </div>
+                <asp:Panel ID="MessagePanel" runat="server" Visible="false" CssClass="alert">
+                    <asp:Literal ID="MessageText" runat="server" Mode="Encode" />
+                </asp:Panel>
+                <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+            </main>
+        </div>
+        <footer class="footer">
+            Postgraduate Office portal. Databases I coursework, German University in Cairo, 2021. Completed in 2026.
+        </footer>
+    </form>
+</body>
+</html>

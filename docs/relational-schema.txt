@@ -1,0 +1,22 @@
+user (id int, priamry key (id))||
+admin (id int, primary key(id), foreign key (id) references user on delete cascade on update cascade)||
+student (id int ,email varchar(100), type varchar(20) , Gpa real not null, first_name varchar(20), last_name varchar(20),address varchar(100), faculty varchar(20),primary key (id), foreign key (id) references user on delete cascade on update cascade) ||
+phone_values (id int, phone int, primary key (id,phone),foreign key (id) references student on delete cascade on update cascade , foregin key (phone) references student on delete cascade on update cascade) ||
+supervisor (name varchar(20), faculty varchar (20), email varchar(100), id int, primary key (id),foreign key (id) references user on delete cascade on update cascade) ||
+thesis (type varchar(20), title varchar(20), field varchar (30), startDate varchar(15), endDate varchar (15),seminar_date varchar (20), num_of_extensions_needed int, serial int,number_of_years int, student_id int, payment decimal(5,3), defense_id int, primary key (serial), foreign key (student_id) references student on delete cascade on update cascade, foreign key (payment) references payment on delete cascade on update cascade, foreign key (defense_id) references defense on delete cascade on update cascade, number_of_years= endDate-startDate)||
+defense (date varchar(20), grade char(1), location varchar(100), defense_id int, primary key (defense_id))||
+examiner (name varchar(20), field varchar(15), isInternational bit, id int, primary key(id))||
+progess_report(number int, serial_number int, description varchar(50), date varchar(15), evaluation char(1), student_id, primary key (number, serial_number), foreign key (serial_number) references thesis on delete cascade on update cascade, foreign key (student_id) references student on delete cascade on update cascade)||
+course (id int, code varchar(12), credit_hours int, fee decimal (4,2), primary key (id))||
+publication (place varchar(100), host varchar(15), title varchar(20), date varchar(15), id int, student_id int, primary key (id), foreign key (student_id) references student on delete cascade on update cascade)||
+payment (id int, total_amount int, fund_percentage decimal(3,2), no_of_installments int, student_id int, primary key (id), foreign key (student_id) references student)||
+installment (date varchar(15), amount int, status varchar (6), number int, pay_id int, primary key(number,pay_id), foreign key (pay_id) references payment on delete cascade on update cascade)||
+Gucian (undergrad_id int, ID int, primary key (ID), foreign key (ID) references student on delete cascade on update cascade)||
+Non_Gucian (ID int, primary key (ID), foreign key (ID) references student on delete cascade on update cascade)||
+evaluate (examiner_id int, defense_id int, comment varchar(100), primary key (examiner_id,defense_id), foreign key (examiner_id) references examiner on delete cascade on update cascade,foreign key (defense_id) references defense on delete cascade on update cascade)||
+takes (non_gucian_id int, course_id, grade char(1), primary key (non_gucian_id,course_id), foreign key (non_gucian_id) references Non_Gucian on delete cascade on update cascade, foreign key (course_id) references course on delete cascade on update cascade)||
+includes (publication_id int, thesis_id int, accepted bit, primary key (publication_id,thesis_id), foreign key (publication_id) references publication on delete cascade on update cascade, foreign key (thesis_id) references thesis on delete cascade on update cascade)||
+evaluates_2 (supervisor_id int, progressn int, serial_n int, primary key (supervisor_id,progressn,serial_n), foreign key (supervisor_id) references supervisor on delete cascade on update cascade, foreign key (progressn) references progress_report on delete cascade on update cascade, foreign key (serial_n) references progress_report on delete cascade on update cascade)||
+supervises (supervisor_id int, student_id int, primary key (supervisor_id,student_id), foreign key (supervisor_id) references supervisor on delete cascade on update cascade, foreign key (student_id) references student on delete cascade on update cascade)||
+supervises_2 (serial int, super_ID int, primary key (serial,super_ID), foreign key (serial) references thesis on delete cascade on update cascade, foreign key (super_ID) references supervisor on delete cascade on update cascade)||
+

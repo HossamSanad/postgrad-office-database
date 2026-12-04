@@ -1,0 +1,43 @@
+# SQL Server and the web portal. Copy .env.example to .env first.
+#   docker compose up --build
+# The portal is then on http://localhost:8080 (PORTAL_PORT changes the port).
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    platform: linux/amd64
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:?Copy .env.example to .env and set MSSQL_SA_PASSWORD}
+    volumes:
+      - dbdata:/var/opt/mssql
+
+  # Runs once: creates the database, the demo data and the application login.
+  db-init:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    platform: linux/amd64
+    depends_on:
+      - db
+    environment:
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:?Copy .env.example to .env and set MSSQL_SA_PASSWORD}
+      PORTAL_DB_PASSWORD: ${PORTAL_DB_PASSWORD:?Copy .env.example to .env and set PORTAL_DB_PASSWORD}
+      LOAD_DEMO_DATA: ${LOAD_DEMO_DATA:-1}
+    volumes:
+      - ./sql/milestone-3:/sql:ro
+      - ./docker/init-db.sh:/init-db.sh:ro
+    entrypoint: ["/bin/bash", "/init-db.sh"]
+    restart: "no"
+
+  web:
+    build: ./web
+    depends_on:
+      db-init:
+        condition: service_completed_successfully
+    environment:
+      # Overrides the connection string in Web.config. The application signs in
+      # as portal_app, which may only execute stored procedures.
+      POSTGRAD_CONNECTION_STRING: "Server=db,1433;Database=PostGradOffice;User Id=portal_app;Password=${PORTAL_DB_PASSWORD:?Copy .env.example to .env and set PORTAL_DB_PASSWORD}"
+    ports:
+      - "127.0.0.1:${PORTAL_PORT:-8080}:8080"
+
+volumes:
+  dbdata:

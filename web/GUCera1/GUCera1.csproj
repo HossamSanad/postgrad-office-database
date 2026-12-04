@@ -1,0 +1,451 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{319363C2-4982-4B4A-BE65-7929D6FA4AF3}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GUCera1</RootNamespace>
+    <AssemblyName>GUCera1</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44372</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AddComment.aspx" />
+    <Content Include="addExandDefense.aspx" />
+    <Content Include="AddGrade.aspx" />
+    <Content Include="addlinkpublication.aspx" />
+    <Content Include="AddProgressReport.aspx" />
+    <Content Include="Addpublication.aspx" />
+    <Content Include="Admin.aspx" />
+    <Content Include="AdminCourses.aspx" />
+    <Content Include="AdminReports.aspx" />
+    <Content Include="AdminStudents.aspx" />
+    <Content Include="AdminSupervisorProfile.aspx" />
+    <Content Include="allNames.aspx" />
+    <Content Include="cancelThesis.aspx" />
+    <Content Include="Default.aspx" />
+    <Content Include="EditStudentProfile.aspx" />
+    <Content Include="evaluateReport.aspx" />
+    <Content Include="Examiner.aspx" />
+    <Content Include="ExaminerHome.aspx" />
+    <Content Include="ExaminerUpdateData.aspx" />
+    <Content Include="FillProgressReport.aspx" />
+    <Content Include="IssueInstallments.aspx" />
+    <Content Include="IssuePayment.aspx" />
+    <Content Include="Linkpublication.aspx" />
+    <Content Include="Login.aspx" />
+    <Content Include="Mythesis.aspx" />
+    <Content Include="ProgressReport.aspx" />
+    <Content Include="publications.aspx" />
+    <Content Include="Registration.aspx" />
+    <Content Include="SearchThesis.aspx" />
+    <Content Include="Site.Master" />
+    <Content Include="Student.aspx" />
+    <Content Include="StudentPayments.aspx" />
+    <Content Include="StudentRegister.aspx" />
+    <Content Include="supervisor.aspx" />
+    <Content Include="SupervisorProfile.aspx" />
+    <Content Include="SupervisorRegister.aspx" />
+    <Content Include="UpdateExt.aspx" />
+    <Content Include="ViewAllThesisIattended.aspx" />
+    <Content Include="ViewCoursesGrades.aspx" />
+    <Content Include="ViewStudentProfile.aspx" />
+    <Content Include="viewSupervisors.aspx" />
+    <Content Include="viewThesis.aspx" />
+    <Content Include="Content\site.css" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddComment.aspx.cs">
+      <DependentUpon>AddComment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddComment.aspx.designer.cs">
+      <DependentUpon>AddComment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="addExandDefense.aspx.cs">
+      <DependentUpon>addExandDefense.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="addExandDefense.aspx.designer.cs">
+      <DependentUpon>addExandDefense.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AddGrade.aspx.cs">
+      <DependentUpon>AddGrade.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddGrade.aspx.designer.cs">
+      <DependentUpon>AddGrade.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="addlinkpublication.aspx.cs">
+      <DependentUpon>addlinkpublication.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="addlinkpublication.aspx.designer.cs">
+      <DependentUpon>addlinkpublication.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AddProgressReport.aspx.cs">
+      <DependentUpon>AddProgressReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddProgressReport.aspx.designer.cs">
+      <DependentUpon>AddProgressReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Addpublication.aspx.cs">
+      <DependentUpon>Addpublication.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Addpublication.aspx.designer.cs">
+      <DependentUpon>Addpublication.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin.aspx.cs">
+      <DependentUpon>Admin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin.aspx.designer.cs">
+      <DependentUpon>Admin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdminCourses.aspx.cs">
+      <DependentUpon>AdminCourses.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminCourses.aspx.designer.cs">
+      <DependentUpon>AdminCourses.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdminReports.aspx.cs">
+      <DependentUpon>AdminReports.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminReports.aspx.designer.cs">
+      <DependentUpon>AdminReports.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdminStudents.aspx.cs">
+      <DependentUpon>AdminStudents.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminStudents.aspx.designer.cs">
+      <DependentUpon>AdminStudents.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdminSupervisorProfile.aspx.cs">
+      <DependentUpon>AdminSupervisorProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminSupervisorProfile.aspx.designer.cs">
+      <DependentUpon>AdminSupervisorProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="allNames.aspx.cs">
+      <DependentUpon>allNames.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="allNames.aspx.designer.cs">
+      <DependentUpon>allNames.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="cancelThesis.aspx.cs">
+      <DependentUpon>cancelThesis.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="cancelThesis.aspx.designer.cs">
+      <DependentUpon>cancelThesis.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EditStudentProfile.aspx.cs">
+      <DependentUpon>EditStudentProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EditStudentProfile.aspx.designer.cs">
+      <DependentUpon>EditStudentProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="evaluateReport.aspx.cs">
+      <DependentUpon>evaluateReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="evaluateReport.aspx.designer.cs">
+      <DependentUpon>evaluateReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Examiner.aspx.cs">
+      <DependentUpon>Examiner.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Examiner.aspx.designer.cs">
+      <DependentUpon>Examiner.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExaminerHome.aspx.cs">
+      <DependentUpon>ExaminerHome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExaminerHome.aspx.designer.cs">
+      <DependentUpon>ExaminerHome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExaminerUpdateData.aspx.cs">
+      <DependentUpon>ExaminerUpdateData.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExaminerUpdateData.aspx.designer.cs">
+      <DependentUpon>ExaminerUpdateData.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FillProgressReport.aspx.cs">
+      <DependentUpon>FillProgressReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FillProgressReport.aspx.designer.cs">
+      <DependentUpon>FillProgressReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="IssueInstallments.aspx.cs">
+      <DependentUpon>IssueInstallments.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IssueInstallments.aspx.designer.cs">
+      <DependentUpon>IssueInstallments.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="IssuePayment.aspx.cs">
+      <DependentUpon>IssuePayment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IssuePayment.aspx.designer.cs">
+      <DependentUpon>IssuePayment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Linkpublication.aspx.cs">
+      <DependentUpon>Linkpublication.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Linkpublication.aspx.designer.cs">
+      <DependentUpon>Linkpublication.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mythesis.aspx.cs">
+      <DependentUpon>Mythesis.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mythesis.aspx.designer.cs">
+      <DependentUpon>Mythesis.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ProgressReport.aspx.cs">
+      <DependentUpon>ProgressReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ProgressReport.aspx.designer.cs">
+      <DependentUpon>ProgressReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="publications.aspx.cs">
+      <DependentUpon>publications.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="publications.aspx.designer.cs">
+      <DependentUpon>publications.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Registration.aspx.cs">
+      <DependentUpon>Registration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Registration.aspx.designer.cs">
+      <DependentUpon>Registration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SearchThesis.aspx.cs">
+      <DependentUpon>SearchThesis.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SearchThesis.aspx.designer.cs">
+      <DependentUpon>SearchThesis.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Site.Master.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site.Master.designer.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Student.aspx.cs">
+      <DependentUpon>Student.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Student.aspx.designer.cs">
+      <DependentUpon>Student.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StudentPayments.aspx.cs">
+      <DependentUpon>StudentPayments.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StudentPayments.aspx.designer.cs">
+      <DependentUpon>StudentPayments.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StudentRegister.aspx.cs">
+      <DependentUpon>StudentRegister.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StudentRegister.aspx.designer.cs">
+      <DependentUpon>StudentRegister.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="supervisor.aspx.cs">
+      <DependentUpon>supervisor.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="supervisor.aspx.designer.cs">
+      <DependentUpon>supervisor.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SupervisorProfile.aspx.cs">
+      <DependentUpon>SupervisorProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SupervisorProfile.aspx.designer.cs">
+      <DependentUpon>SupervisorProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SupervisorRegister.aspx.cs">
+      <DependentUpon>SupervisorRegister.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SupervisorRegister.aspx.designer.cs">
+      <DependentUpon>SupervisorRegister.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UpdateExt.aspx.cs">
+      <DependentUpon>UpdateExt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UpdateExt.aspx.designer.cs">
+      <DependentUpon>UpdateExt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewAllThesisIattended.aspx.cs">
+      <DependentUpon>ViewAllThesisIattended.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewAllThesisIattended.aspx.designer.cs">
+      <DependentUpon>ViewAllThesisIattended.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewCoursesGrades.aspx.cs">
+      <DependentUpon>ViewCoursesGrades.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewCoursesGrades.aspx.designer.cs">
+      <DependentUpon>ViewCoursesGrades.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewStudentProfile.aspx.cs">
+      <DependentUpon>ViewStudentProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewStudentProfile.aspx.designer.cs">
+      <DependentUpon>ViewStudentProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="viewSupervisors.aspx.cs">
+      <DependentUpon>viewSupervisors.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="viewSupervisors.aspx.designer.cs">
+      <DependentUpon>viewSupervisors.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="viewThesis.aspx.cs">
+      <DependentUpon>viewThesis.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="viewThesis.aspx.designer.cs">
+      <DependentUpon>viewThesis.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Code\Db.cs" />
+    <Compile Include="Code\ExaminerDefenses.cs" />
+    <Compile Include="Code\Navigation.cs" />
+    <Compile Include="Code\PasswordHasher.cs" />
+    <Compile Include="Code\PortalPage.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>54874</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44372/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

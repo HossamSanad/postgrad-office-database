@@ -1,0 +1,17 @@
+.DS_Store
+
+# Visual Studio and build output
+bin/
+obj/
+packages/
+.vs/
+*.user
+*.suo
+
+# Local settings and secrets
+.env
+
+# Browser checks
+node_modules/
+package-lock.json
+test-results/
